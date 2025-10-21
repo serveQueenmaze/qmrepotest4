@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand tokens */
+:root {
+  --gold: #C7A869;
+  --gold-dark: #A78643;
+  --burgundy: #41161B;
+  --ink: #0B0B0C;
+  --micro: #8B8B8B;
+}
+
+.font-display {
+  font-family: var(--font-cinzel), serif;
+  letter-spacing: .02em;
+}
+body {
+  font-family: var(--font-body), serif;
+}
+
+/* Spectral spacing refinement */
+h1, h2, h3 { line-height: 1.15; }
+p, li { line-height: 1.7; }
+blockquote { font-style: italic; line-height: 1.6; }
+p { font-feature-settings: "liga" 1, "kern" 1, "onum" 1; }
+
+/* House card hover glow */
+.house-card:hover .house-label {
+  text-shadow: 0 0 6px rgba(199, 168, 105, 0.6);
+}
